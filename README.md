@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @fskvll
-- I’m interested in software development,music and heavy weights
+- I’m interested in a variety of things
 - 📫 Reach me on discord FS#0001
 
 <!---
