@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @fskvll
 - I’m interested in a variety of things
-- 📫 Reach me on discord FS#0001
+<!---📫 Reach me on discord FS#0001-->
 
 <!---
 fskvll/fskvll is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
