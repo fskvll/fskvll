@@ -4,7 +4,6 @@
 
 <p align="center">
   <img align="middle" src="./assets/zorua-left.svg" width="40" alt="">
-  <img align="middle" src="https://server.jagaldol.com/profile-counter/fskvll-github/count.svg" width="154" alt="Profile views">
   <img align="middle" src="./assets/zorua-right.svg" width="40" alt="">
 </p>
 
