@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224" height="150" viewBox="0 0 224 150">
+  <title>Zoroark</title>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#ae2842" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#ae2842" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="112" cy="76" rx="112" ry="74" fill="url(#glow)"/>
+  <path fill="#cb4968" opacity=".65" d="M22 84h3v3h-3z M48 24h3v3h-3z M200 39h3v3h-3z M41 122h2v2h-2z M188 17h2v2h-2z M203 117h3v3h-3z"/>
+  <image x="14" y="-24" width="192" height="192" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgBAMAAAAQtmoLAAAAKlBMVEUAAAAQEBAYtLQgIDEpMUExg4NKEClKSlJiYmp7KUF7e4OsEEHNSlrNzc2g8n1nAAAAAXRSTlMAQObYZgAAA2pJREFUWMPtl81q20AQxyVUEnrzVm5toV76BhFjYqk+Ce8l9z5AQsA05GR82FyNoZqQS4Nak61PObY34xBq9kUKfZnOrpQ0aaOVfCoFD44x5P/b+dyx7Dhb29rW/qW1NgVS8+425rwC6DUCXA0caCnwRsAzUvXkaHTo8WYAhbOzHim1bPO0afynC6WOwhuefmwEcDpezdWa83AtGwA7i1Ol7dPBTaiUrHdyqgpAqVS/rWGvCbACkoYa4HwIANVyeK7WC7V6e63TMB4456mlvLOFuiX9t+tCfxuqG84seg+poir++iUs87g9Ysxa03MSrXCBd4CUcn5oAXY10D9XU6NeDUh/YiV2L+hQPL8yDqAXaAf0srgI1Ro/oI5IsnYqpXGRW1oRqO84QEykzFNeACMpLc1z1dX0J85I32vzwABzmeTVrfPWF59/4ETKiN8B8oT0EFVl/f78xZmayLyd8mFSAPMAoLJ5MSJeBALaNBHDqARcS/P63zFjQoxJz1kJSFvnPDHuiEln3NMzxygJJiGxAQ4jPQOfgFR/8hEwOLSvGcYiA0AkBGVENZ7XbSbwfYoIfCoOAaweGEJPX7RIaj1iUAd4uqYcICn0tR6g3+Y+6aHQT6mutg0IcIZjP6L4IywCsgNAkkwQwbohzBIdEJlfOa6FXkwcL56uVKC6Ri/bfPg08Vz1UZDRf71peBkujT4/oSoMnwQGKu/T+ea0mIJiMz2weaSrpvMYHf55e9hgJYp4XZpbhjAN5nAcvSu22ejP7D0mw7y8W12fhgKzeCqPIXpDQHI0kpd/9TgPyzMEdgGpwhm+kgBvdB8puL+BFrvTZxiTUdGoIy/pD2D/CeD+olJxsTuLZ7rTwBgYSyobuHumW9zJJmY0mF/o96s7bvTZRBgAWy7URLRr9HRRRWwAp3Rx0qrc+SQUrOV2/AJwi6QrU3ZiQXpTNZOEUxCW7xW6zGV5uwWgL7r1e6UjyuF0S6D2AUWM77YOzrImTxz3gMOybNLEg7g/1hdir1bfEcL/vW5FnQu3i+KBiDamPYudY9238YP9LOzA6WAV44PSEDC2L7JleIvsUQXsSbiv1dHDttJaqInp8RS4dPvEJg++np71TYDBFWCyAeAtcgVqA8BdBmu22ARouUsn3Ohpn57x3e0PpK39t/YLpVyd+pd1Xv8AAAAASUVORK5CYII="/>
+</svg>
