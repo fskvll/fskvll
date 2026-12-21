@@ -1,13 +1,5 @@
 # Filip Slavkovic
 
-I'm a junior system engineer in Austria. I look after servers, set up monitoring and write shell scripts for recurring tasks. I'm learning how to manage cloud infrastructure with code.
+I look after servers and write shell scripts for the checks I used to run by hand.
 
-I studied electronics at HTL Mödling. I've played guitar for years, and my diploma project gave me a chance to write software for singers.
-
-### [Vocal Range Analyzer](https://github.com/fskvll/vocalrangeanalyzer)
-
-Sing a low note, a high note and a short melody. The app plots your lowest and highest notes against six vocal ranges. I built this version in JavaScript so you can try it in a browser without uploading a recording.
-
-### [Asteroid](https://github.com/fskvll/Asteroid-Android)
-
-I made this game in Java while learning Android for my diploma project. You can steer with one thumb and shoot with the other.
+[hostcheck](https://github.com/fskvll/hostcheck) checks disk and memory usage on Linux. If a drive is missing, it catches that before reporting free space on the wrong filesystem.
